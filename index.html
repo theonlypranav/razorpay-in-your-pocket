@@ -595,7 +595,7 @@ async function readClaim() {
       '<div class="sub"><b>Reason.</b> Lamp arrived with the glass shade cracked in two places; the customer wants money back, not a replacement.</div>' +
       '<div class="sub"><b>Evidence needed.</b> Photo of the item and its packaging, within 48 hours of delivery.</div>' +
       '<div class="sub"><b>Confidence.</b> High. A clear damage report, inside the window.</div>' +
-      '<div class="small">Saved copy of a live reading. The hosted build classifies this message as you watch.</div>';
+      '<div class="small">Saved copy of a live reading. This build runs without a live model; the AI version classifies the message as you watch.</div>';
     if (!S.code) {
       S.code = 'damaged';
       document.querySelectorAll('[data-a="code"]').forEach(b => b.classList.toggle('on', b.dataset.v === 'damaged'));
